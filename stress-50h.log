@@ -1,0 +1,9 @@
+2026-12-16 16:22:51 Starting: duration=3000 min, dwell=30 s, normal_probability=0.85, stress_values=(0.5, 1.0, 2.0, 4.0, 5.0, 7.0, 8.0, 10.3, 15.0), current_limit=0.1 A
+2026-12-16 16:22:51 Connected to: HEWLETT-PACKARD,E3632A,0,2.5-6.1-2.1
+2026-12-16 16:22:52 Test active; initial setpoint=12.00 V; current limit=0.10 A
+2026-12-16 16:23:52 step=2; voltage=5.00 V; kind=stress
+2026-12-16 16:28:23 step=11; voltage=8.00 V; kind=stress
+2026-12-16 16:29:53 step=14; voltage=4.00 V; kind=stress
+2026-12-16 16:31:53 step=18; voltage=10.30 V; kind=stress
+2026-12-16 16:32:54 step=20; voltage=12.38 V; kind=normal
+2026-12-16 16:36:45 Test stopped by user; supply set to 13.40 V and left ON; current limit=0.10 A
