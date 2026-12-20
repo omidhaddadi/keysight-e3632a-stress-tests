@@ -52,5 +52,6 @@ limits need to differ from the values documented above.
 
 ## Test records
 
-See [`TEST_RESULTS.md`](TEST_RESULTS.md) for a summary of recorded runs.
-Original logs are under [`logs/`](logs/).
+See [TEST_RESULTS.md](TEST_RESULTS.md) for a summary of recorded runs.
+Original logs are [voltage_stress_test.log](voltage_stress_test.log) and
+[stress-50h.log](stress-50h.log).
